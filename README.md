@@ -330,3 +330,4 @@ may be out of scope for this repository.
 * [Awesome K8s](https://github.com/pditommaso/awesome-k8s), retrieved 2024-11-18
 * [Declarative application management in Kubernetes](https://github.com/kubernetes/design-proposals-archive/blob/main/architecture/declarative-application-management.md), retrieved 2025-02-09
 * [Kubernetes Configuration in 2024](https://itnext.io/kubernetes-configuration-in-2024-434abc7a5a1b), retrieved 2025-02-09
+* [KOMET : a verification framework for reliable kubernetes-based deployments – Diarra, Boubacar](https://theses.hal.science/tel-05890667), retrieved 2026-12-04

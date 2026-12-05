@@ -39,6 +39,10 @@ let _sources = [
 		name: {text: "Kubernetes Configuration in 2024", url: "https://itnext.io/kubernetes-configuration-in-2024-434abc7a5a1b"}
 		date: "2025-02-09"
 	},
+	{
+		name: {text: "KOMET : a verification framework for reliable kubernetes-based deployments – Diarra, Boubacar", url: "https://theses.hal.science/tel-05890667"}
+		date: "2026-12-04"
+	},
 ]
 
 _sources_checks: {
