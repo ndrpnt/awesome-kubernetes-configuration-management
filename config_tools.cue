@@ -247,9 +247,14 @@ let _config_tools = [
 	},
 	{
 		name:      {text: "Gatekeeper", repo: "open-policy-agent/gatekeeper"}
-		features:  ["M", "V", "I"]
+		features:  ["M", "V", "I", "L"]
 		languages: ["Rego"]
-		info: notes: "External data support"
+		info: {
+			notes: "External data support"
+			related: [
+				{text: "gator", repo: "open-policy-agent/gatekeeper/tree/master/cmd/gator"},
+			]
+		}
 	},
 	{
 		name:      {text: "Kubewarden", repo: "kubewarden/kubewarden-controller"}

@@ -59,7 +59,7 @@ may be out of scope for this repository.
 | [Flux v2](https://github.com/fluxcd/flux2) | DI | | Related: [Weave GitOps](https://github.com/weaveworks/weave-gitops); |
 | [foremast](https://github.com/intuit/foremast) | | | Unreviewed; |
 | [Forge](https://github.com/datawire/forge/) | | | Unreviewed; |
-| [Gatekeeper](https://github.com/open-policy-agent/gatekeeper) | MVI | Rego | External data support; |
+| [Gatekeeper](https://github.com/open-policy-agent/gatekeeper) | MVIL | Rego | Related: [gator](https://github.com/open-policy-agent/gatekeeper/tree/master/cmd/gator); External data support; |
 | [generator-kubegen](https://github.com/sesispla/generator-kubegen) | | | Unreviewed; |
 | [Gimlet](https://github.com/gimlet-io/gimlet) | DI | | Abandoned; |
 | [gitkube](https://github.com/hasura/gitkube) | | | Unreviewed; |
