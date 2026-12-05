@@ -10,11 +10,11 @@ import (
 		// Runs in cluster.
 		"I" |
 
-		// Runs locally.
-		"L" |
+			// Runs locally.
+			"L" |
 
-		// Runs side-by-side with the application.
-		"A"
+			// Runs side-by-side with the application.
+			"A"
 
 	name: #Link
 	info: #Info
@@ -25,40 +25,40 @@ import (
 
 let _secret_tools = [
 	{
-		name: {text: "agebox", repo: "slok/agebox"}
+		name:     {text: "agebox", repo: "slok/agebox"}
 		features: ["L"]
 	},
 	{
-		name: {text: "External Secrets", repo: "external-secrets/external-secrets"}
+		name:     {text: "External Secrets", repo: "external-secrets/external-secrets"}
 		features: ["I"]
 	},
 	{
-		name: {text: "helm-secrets", repo: "jkroepke/helm-secrets"}
+		name:     {text: "helm-secrets", repo: "jkroepke/helm-secrets"}
 		features: ["L"]
 	},
 	{
-		name: {text: "Sealed Secrets", repo: "bitnami-labs/sealed-secrets"}
+		name:     {text: "Sealed Secrets", repo: "bitnami-labs/sealed-secrets"}
 		features: ["I"]
 	},
 	{
-		name: {text: "SOPS", repo: "getsops/sops"}
+		name:     {text: "SOPS", repo: "getsops/sops"}
 		features: ["L", "A"]
 	},
 	{
-		name: {text: "Tesoro", repo: "kapicorp/tesoro"}
+		name:     {text: "Tesoro", repo: "kapicorp/tesoro"}
 		features: ["I"]
 		info: abandoned: true
 	},
 	{
-		name: {text: "vals", repo: "helmfile/vals"}
+		name:     {text: "vals", repo: "helmfile/vals"}
 		features: ["A"]
 	},
 	{
-		name: {text: "Murmur", repo: "busser/murmur"}
+		name:     {text: "Murmur", repo: "busser/murmur"}
 		features: ["A"]
 	},
 	{
-		name: {text: "Secrets Store CSI Driver", repo: "kubernetes-sigs/secrets-store-csi-driver"}
+		name:     {text: "Secrets Store CSI Driver", repo: "kubernetes-sigs/secrets-store-csi-driver"}
 		features: ["I"]
 		info: related: [
 			{text: "AWS Secrets Manager and Systems Manager Parameter Store provider", repo: "aws/secrets-store-csi-driver-provider-aws"},
@@ -69,116 +69,116 @@ let _secret_tools = [
 		]
 	},
 	{
-		name: {text: "Vault Secrets Operator (HashiCorp)", repo: "hashicorp/vault-secrets-operator"}
+		name:     {text: "Vault Secrets Operator (HashiCorp)", repo: "hashicorp/vault-secrets-operator"}
 		features: ["I"]
 	},
 	{
-		name: {text: "Vault Secrets Operator (Rico Berger)", repo: "ricoberger/vault-secrets-operator"}
+		name:     {text: "Vault Secrets Operator (Rico Berger)", repo: "ricoberger/vault-secrets-operator"}
 		features: ["I"]
 	},
 	{
-		name: {text: "vault-k8s", repo: "hashicorp/vault-k8s"}
+		name:     {text: "vault-k8s", repo: "hashicorp/vault-k8s"}
 		features: ["A"]
 	},
 	{
-		name: {text: "BlackBox", repo: "StackExchange/blackbox"}
+		name:     {text: "BlackBox", repo: "StackExchange/blackbox"}
 		features: ["L"]
 	},
 	{
-		name: {text: "git-crypt", repo: "AGWA/git-crypt"}
+		name:     {text: "git-crypt", repo: "AGWA/git-crypt"}
 		features: ["L"]
 	},
 	{
-		name: {text: "git-secret", repo: "sobolevn/git-secret"}
+		name:     {text: "git-secret", repo: "sobolevn/git-secret"}
 		features: ["L"]
 	},
 	{
-		name: {text: "pass", url: "https://www.passwordstore.org"}
+		name:     {text: "pass", url: "https://www.passwordstore.org"}
 		features: ["L"]
 	},
 	{
-		name: {text: "transcrypt", repo: "elasticdog/transcrypt"}
+		name:     {text: "transcrypt", repo: "elasticdog/transcrypt"}
 		features: ["L"]
 	},
 	{
-		name: {text: "git-encrypt", repo: "shadowhand/git-encrypt"}
-		features: ["L"]
-		info: abandoned: true
-	},
-	{
-		name: {text: "Keyringer", repo: "quarkslab/keyringer"}
+		name:     {text: "git-encrypt", repo: "shadowhand/git-encrypt"}
 		features: ["L"]
 		info: abandoned: true
 	},
 	{
-		name: {text: "yaml-crypt", repo: "autoapply/yaml-crypt"}
-		features: ["L"]
-	},
-	{
-		name: {text: "secure_yaml", repo: "huwtl/secure_yaml"}
+		name:     {text: "Keyringer", repo: "quarkslab/keyringer"}
 		features: ["L"]
 		info: abandoned: true
 	},
 	{
-		name: {text: "ejson", repo: "Shopify/ejson"}
+		name:     {text: "yaml-crypt", repo: "autoapply/yaml-crypt"}
+		features: ["L"]
+	},
+	{
+		name:     {text: "secure_yaml", repo: "huwtl/secure_yaml"}
+		features: ["L"]
+		info: abandoned: true
+	},
+	{
+		name:     {text: "ejson", repo: "Shopify/ejson"}
 		features: ["L"]
 		info: related: [
 			{text: "ejson2env", repo: "Shopify/ejson2env"},
 		]
 	},
 	{
-		name: {text: "Hiera eyaml", repo: "voxpupuli/hiera-eyaml"}
+		name:     {text: "Hiera eyaml", repo: "voxpupuli/hiera-eyaml"}
 		features: ["L"]
 	},
 	{
-		name: {text: "Teller", repo: "tellerops/teller"}
+		name:     {text: "Teller", repo: "tellerops/teller"}
 		features: ["L"]
 		info: related: [
 			{text: "Helm-teller", repo: "tellerops/helm-teller"},
 		]
 	},
 	{
-		name: {text: "Infisical Secrets Operator", repo: "Infisical/infisical/tree/main/k8-operator"}
+		name:     {text: "Infisical Secrets Operator", repo: "Infisical/infisical/tree/main/k8-operator"}
 		features: ["I"]
 		info: related: [
 			{text: "Infisical", repo: "Infisical/infisical"},
 		]
 	},
 	{
-		name: {text: "aws-secret-operator", repo: "mumoshu/aws-secret-operator"}
+		name:     {text: "aws-secret-operator", repo: "mumoshu/aws-secret-operator"}
 		features: ["I"]
 	},
 	{
-		name: {text: "Kube-secret-syncer", repo: "contentful-labs/kube-secret-syncer"}
+		name:     {text: "Kube-secret-syncer", repo: "contentful-labs/kube-secret-syncer"}
 		features: ["I"]
 	},
 	{
-		name: {text: "conjur-authn-k8s-client", repo: "cyberark/conjur-authn-k8s-client"}
+		name:     {text: "conjur-authn-k8s-client", repo: "cyberark/conjur-authn-k8s-client"}
 		features: ["A"]
 	},
 	{
-		name: {text: "Azure Key Vault to Kubernetes (akv2k8s)", repo: "SparebankenVest/azure-key-vault-to-kubernetes"}
+		name:     {text: "Azure Key Vault to Kubernetes (akv2k8s)", repo: "SparebankenVest/azure-key-vault-to-kubernetes"}
 		features: ["I", "A"]
 	},
 	{
-		name: {text: "Kamus", repo: "Soluto/kamus"}
+		name:     {text: "Kamus", repo: "Soluto/kamus"}
 		features: ["I", "A"]
 	},
 	{
-		name: {text: "Rot", repo: "candiddev/rot"}
+		name:     {text: "Rot", repo: "candiddev/rot"}
 		features: ["L"]
 	},
 	{
-		name: {text: "Piggy", repo: "KongZ/piggy"}
+		name:     {text: "Piggy", repo: "KongZ/piggy"}
 		features: ["A"]
 	},
 	{
-		name: {text: "helm-ssm", repo: "totango/helm-ssm"}
+		name:     {text: "helm-ssm", repo: "totango/helm-ssm"}
 		features: ["L"]
 		info: abandoned: true
 	},
 	{
-		name: {text: "SOPS secrets operator", repo: "isindir/sops-secrets-operator"}
+		name:     {text: "SOPS secrets operator", repo: "isindir/sops-secrets-operator"}
 		features: ["I"]
 	},
 	{
@@ -190,7 +190,7 @@ let _secret_tools = [
 		info: reviewed: false
 	},
 	{
-		name: {text: "argocd-vault-plugin", repo: "argoproj-labs/argocd-vault-plugin"}
+		name:     {text: "argocd-vault-plugin", repo: "argoproj-labs/argocd-vault-plugin"}
 		features: ["I"]
 		info: notes: "Inject values from secret managers (11 available) into Kubernetes resources"
 	},
@@ -207,7 +207,7 @@ let _secret_tools = [
 		info: reviewed: false
 	},
 	{
-		name: {text: "KSOPS", repo: "viaduct-ai/kustomize-sops"}
+		name:     {text: "KSOPS", repo: "viaduct-ai/kustomize-sops"}
 		features: ["L"]
 	},
 	{
@@ -215,43 +215,43 @@ let _secret_tools = [
 		info: reviewed: false
 	},
 	{
-		name: {text: "Markhor", repo: "markhork8s/markhor"}
+		name:     {text: "Markhor", repo: "markhork8s/markhor"}
 		features: ["I"]
 	},
 	{
-		name: {text: "Helm Sops", repo: "camptocamp/helm-sops"}
+		name:     {text: "Helm Sops", repo: "camptocamp/helm-sops"}
 		features: ["L"]
 	},
 	{
-		name: {text: "SOPS-Operator", repo: "peak-scale/sops-operator"}
+		name:     {text: "SOPS-Operator", repo: "peak-scale/sops-operator"}
 		features: ["I"]
 	},
 	{
-		name: {text: "lockenv", repo: "illarion/lockenv"}
+		name:     {text: "lockenv", repo: "illarion/lockenv"}
 		features: ["L"]
 	},
 	{
-		name: {text: "kavo", repo: "stefanoverna/kavo"}
+		name:     {text: "kavo", repo: "stefanoverna/kavo"}
 		features: ["L"]
 	},
 	{
-		name: {text: "age-vault", repo: "leolimasa/age-vault"}
+		name:     {text: "age-vault", repo: "leolimasa/age-vault"}
 		features: ["L"]
 	},
 	{
-		name: {text: "ROPS", repo: "gibbz00/rops"}
+		name:     {text: "ROPS", repo: "gibbz00/rops"}
 		features: ["L"]
 	},
 	{
-		name: {text: "SecretSpec", repo: "cachix/secretspec"}
+		name:     {text: "SecretSpec", repo: "cachix/secretspec"}
 		features: ["L", "A"]
 	},
 	{
-		name: {text: "fnox", repo: "jdx/fnox"}
+		name:     {text: "fnox", repo: "jdx/fnox"}
 		features: ["L", "A"]
 	},
 	{
-		name: {text: "Kloak", repo: "spinningfactory/kloak"}
+		name:     {text: "Kloak", repo: "spinningfactory/kloak"}
 		features: ["A"]
 	},
 ]
@@ -259,6 +259,6 @@ let _secret_tools = [
 _secret_tools_checks: {
 	unique_name_text: list.UniqueItems() & [for t in _secret_tools {t.name.text}]
 	unique_name_repo: list.UniqueItems() & [for t in _secret_tools {t.name.repo}]
-	unique_name_url: list.UniqueItems() & [for t in _secret_tools {t.name.url}]
+	unique_name_url:  list.UniqueItems() & [for t in _secret_tools {t.name.url}]
 }
 data: secret_tools: [...#SecretTool] & list.Sort(_secret_tools, {x: _, y: _, less: strings.ToLower(x.name.text) < strings.ToLower(y.name.text)})
