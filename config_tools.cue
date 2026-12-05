@@ -1187,6 +1187,20 @@ let _config_tools = [
 		name:     {text: "Flux Schema", repo: "fluxcd/flux-schema"}
 		features: ["V", "L"]
 	},
+	{
+		name:     {text: "KubeSec", repo: "paser-group/KubeSec"}
+		features: ["V", "L"]
+		info: abandoned: true
+	},
+	{
+		name:     {text: "Terrascan", repo: "tenable/terrascan"}
+		features: ["V", "L"]
+		info: abandoned: true
+	},
+	{
+		name:     {text: "kubernetes-validate", repo: "willthames/kubernetes-validate"}
+		features: ["V", "L"]
+	},
 ]
 
 _config_tools_checks: {

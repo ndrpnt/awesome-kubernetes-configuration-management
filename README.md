@@ -1,7 +1,7 @@
 # Awesome Kubernetes Configuration Management
 
 This list contains
-220 configuration management tools,
+223 configuration management tools,
 52 secret management tools,
 and 12 related tools.
 Contributions are welcome.
@@ -147,8 +147,10 @@ may be out of scope for this repository.
 | [kuber](https://github.com/sernst/kuber) | GMVDL | Python | Abandoned; |
 | [kuberig](https://github.com/teyckmans/kuberig) | | | Unreviewed; |
 | [kubernetes-deploy](https://github.com/Shopify/kubernetes-deploy) | | | Unreviewed; |
+| [kubernetes-validate](https://github.com/willthames/kubernetes-validate) | VL | | |
 | [Kubes](https://github.com/boltops-tools/kubes) | GDL | DSL | |
 | [Kubescape](https://github.com/kubescape/kubescape) | VIL | Rego | External data support; |
+| [KubeSec](https://github.com/paser-group/KubeSec) | VL | | Abandoned; |
 | [Kubeval](https://github.com/instrumenta/kubeval) | VL | | Abandoned; |
 | [KubeVela](https://github.com/kubevela/kubevela) | GDIL | | |
 | [Kubevious](https://github.com/kubevious/kubevious) | VL | DSL | |
@@ -230,6 +232,7 @@ may be out of scope for this repository.
 | [Telefonistka](https://github.com/commercetools/telefonistka) | PL | YAML | |
 | [Terraform](https://github.com/hashicorp/terraform) | GDSL | HCL | Related: [Kubernetes provider](https://github.com/terraform-providers/terraform-provider-kubernetes), [k8s provider](https://github.com/banzaicloud/terraform-provider-k8s), [Kustomize provider](https://github.com/kbst/terraform-provider-kustomize), [Helm provider](https://github.com/terraform-providers/terraform-provider-helm); |
 | [Terranix](https://github.com/terranix/terranix) | GDSL | Nix | See Terraform; |
+| [Terrascan](https://github.com/tenable/terrascan) | VL | | Abandoned; |
 | [Tilt](https://github.com/tilt-dev/tilt) | GMDL | Starlark | |
 | [Timoni](https://github.com/stefanprodan/timoni) | GDSL | CUE | |
 | [Trivy](https://github.com/aquasecurity/trivy) | VIL | | |
