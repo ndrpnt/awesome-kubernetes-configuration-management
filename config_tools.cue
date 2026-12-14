@@ -1201,6 +1201,11 @@ let _config_tools = [
 		name:     {text: "kubernetes-validate", repo: "willthames/kubernetes-validate"}
 		features: ["V", "L"]
 	},
+	{
+		name:     {text: "ZeroLog Proxy Converter", repo: "ZerologCH/proxy-converter"}
+		features: ["G", "M", "L"]
+		info: notes: "Generates Gateway API and Ingress manifests from NGINX, HAProxy, Caddy, Envoy, and Traefik configs, and migrates Ingress NGINX to Gateway API"
+	},
 ]
 
 _config_tools_checks: {

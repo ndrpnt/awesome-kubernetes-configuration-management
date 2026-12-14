@@ -1,7 +1,7 @@
 # Awesome Kubernetes Configuration Management
 
 This list contains
-223 configuration management tools,
+224 configuration management tools,
 52 secret management tools,
 and 12 related tools.
 Contributions are welcome.
@@ -244,6 +244,7 @@ may be out of scope for this repository.
 | [YAMLScript](https://github.com/yaml/yamlscript) | GL | YAMLScript | |
 | [Yoke](https://github.com/yokecd/yoke) | DSI | | |
 | [ytt](https://github.com/carvel-dev/ytt) | GMVL | YAML, Starlark | |
+| [ZeroLog Proxy Converter](https://github.com/ZerologCH/proxy-converter) | GML | | Generates Gateway API and Ingress manifests from NGINX, HAProxy, Caddy, Envoy, and Traefik configs, and migrates Ingress NGINX to Gateway API; |
 | [Zora](https://github.com/undistro/zora) | VI | CEL | |
 
 ## Secret Management
