@@ -254,6 +254,10 @@ let _secret_tools = [
 		name:     {text: "Kloak", repo: "spinningfactory/kloak"}
 		features: ["A"]
 	},
+	{
+		name:     {text: "summon", repo: "cyberark/summon"}
+		features: ["A"]
+	},
 ]
 
 _secret_tools_checks: {

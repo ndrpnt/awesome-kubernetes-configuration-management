@@ -2,7 +2,7 @@
 
 This list contains
 223 configuration management tools,
-52 secret management tools,
+53 secret management tools,
 and 12 related tools.
 Contributions are welcome.
 
@@ -297,6 +297,7 @@ may be out of scope for this repository.
 | [SOPS secrets operator](https://github.com/isindir/sops-secrets-operator) | I | |
 | [sops-operator](https://github.com/craftypath/sops-operator) | | Unreviewed; |
 | [SOPS-Operator](https://github.com/peak-scale/sops-operator) | I | |
+| [summon](https://github.com/cyberark/summon) | A | |
 | [Teller](https://github.com/tellerops/teller) | L | Related: [Helm-teller](https://github.com/tellerops/helm-teller); |
 | [Tesoro](https://github.com/kapicorp/tesoro) | I | Abandoned; |
 | [transcrypt](https://github.com/elasticdog/transcrypt) | L | |
