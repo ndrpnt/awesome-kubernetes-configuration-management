@@ -2,7 +2,7 @@
 
 This list contains
 223 configuration management tools,
-53 secret management tools,
+54 secret management tools,
 and 12 related tools.
 Contributions are welcome.
 
@@ -290,6 +290,7 @@ may be out of scope for this repository.
 | [ROPS](https://github.com/gibbz00/rops) | L | |
 | [Rot](https://github.com/candiddev/rot) | L | |
 | [Sealed Secrets](https://github.com/bitnami-labs/sealed-secrets) | I | |
+| [secretgen-controller](https://github.com/carvel-dev/secretgen-controller) | I | |
 | [Secrets Store CSI Driver](https://github.com/kubernetes-sigs/secrets-store-csi-driver) | I | Related: [AWS Secrets Manager and Systems Manager Parameter Store provider](https://github.com/aws/secrets-store-csi-driver-provider-aws), [Azure Key Vault provider](https://github.com/Azure/secrets-store-csi-driver-provider-azure), [Google Secret Manager provider](https://github.com/GoogleCloudPlatform/secrets-store-csi-driver-provider-gcp), [HashiCorp Vault provider](https://github.com/hashicorp/vault-csi-provider), [CyberArk Conjur provider (WIP)](https://github.com/cyberark/conjur/pull/2836); |
 | [SecretSpec](https://github.com/cachix/secretspec) | LA | |
 | [secure_yaml](https://github.com/huwtl/secure_yaml) | L | Abandoned; |

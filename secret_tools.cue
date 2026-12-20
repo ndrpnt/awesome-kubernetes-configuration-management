@@ -258,6 +258,10 @@ let _secret_tools = [
 		name:     {text: "summon", repo: "cyberark/summon"}
 		features: ["A"]
 	},
+	{
+		name:     {text: "secretgen-controller", repo: "carvel-dev/secretgen-controller"}
+		features: ["I"]
+	},
 ]
 
 _secret_tools_checks: {
